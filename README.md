@@ -7,9 +7,14 @@
 </h1>
 
 ### About Me ⭐
+
+Postgraduate student @ NTU Singapore
+
+Interested in AI & Agent, blockchain, Web, DevOps, and Software Engineering
+
 - Blog: https://nero978.top
 
-- Email: hi#nero978.top
+- Email: ZIHAO032@e.ntu.edu.sg
 
 
 “这是最后一版，再改我是dog。。”
