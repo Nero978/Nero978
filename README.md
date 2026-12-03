@@ -42,6 +42,6 @@ Interested in AI & Agent, blockchain, Web, DevOps, and Software Engineering
                       佛祖保佑        永无BUG
 
 
-| [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Nero978&show_icons=true&include_all_commits=true&theme=light_github)](https://github-stats-extended.vercel.app/api?username=Nero978&show_icons=true&include_all_commits=true&theme=light_github) | [![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=Nero978&layout=compact&langs_count=8&theme=light_github&card_width=500)](https://github-stats-extended.vercel.app/api/top-langs?username=Nero978&layout=compact&langs_count=8&theme=light_github&card_width=500) |
+| ![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Nero978&show_icons=true&include_all_commits=true&theme=light_github) | ![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=Nero978&layout=compact&langs_count=8&theme=light_github&card_width=500&role=ORGANIZATION_MEMBER,OWNER,COLLABORATOR&exclude_repo=OpenGLRoom) |
 | ------------- | ------------- |
 
