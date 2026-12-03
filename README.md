@@ -42,6 +42,6 @@ Interested in AI & Agent, blockchain, Web, DevOps, and Software Engineering
                       佛祖保佑        永无BUG
 
 
-| [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Nero978&theme=light&hide_border=true)](https://git.io/streak-stats) | <img src="https://github-readme-stats.vercel.app/api?username=Nero978&show_icons=true" alt="logo" height="160" align="right" style="margin: 5px; margin-bottom: 20px;"> |
+| [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Nero978&show_icons=true&include_all_commits=true&theme=light_github)](https://github-stats-extended.vercel.app/api?username=Nero978&show_icons=true&include_all_commits=true&theme=light_github) | [![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=Nero978&layout=compact&langs_count=8&theme=light_github&card_width=500)](https://github-stats-extended.vercel.app/api/top-langs?username=Nero978&layout=compact&langs_count=8&theme=light_github&card_width=500) |
 | ------------- | ------------- |
 
